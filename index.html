@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39; file:; style-src &#39;self&#39; file: &#39;unsafe-inline&#39;; img-src data: blob:; connect-src &#39;none&#39;; object-src &#39;none&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+<meta name="theme-color" content="#24394e"><meta name="color-scheme" content="light">
+<title>مساحة العمل | الإدارة المتكاملة</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="core.js"></script><script defer src="office.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="top-inner">
+    <button class="brand" data-nav="dashboard" type="button"><span class="brand-icon" data-icon="grid"></span><span id="brand-name">مساحة العمل</span></button>
+    <div class="header-actions">
+      <button type="button" class="global-search" data-nav="search" aria-label="البحث الشامل"><span data-icon="search"></span><span>بحث شامل</span><kbd>⌘ K</kbd></button>
+      <button type="button" class="header-button" data-nav="alerts" title="التنبيهات" aria-label="التنبيهات"><span data-icon="bell"></span><b id="alert-badge" hidden>0</b><span class="header-text">التنبيهات</span></button>
+      <button type="button" class="header-button" data-nav="log" title="سجل العمليات" aria-label="سجل العمليات"><span data-icon="history"></span><span class="header-text">السجل</span></button>
+      <button type="button" class="header-button" data-nav="settings" title="الإعدادات" aria-label="الإعدادات"><span data-icon="settings"></span><span class="header-text">الإعدادات</span></button>
+    </div>
+  </div>
+</header>
+<main class="workspace" id="workspace">
+  <nav class="main-nav glass" id="main-nav" aria-label="القائمة الرئيسية"></nav>
+  <div id="storage-warning" class="warning" role="alert" hidden></div>
+  <div id="view" aria-live="off"><div class="loading glass">جارٍ فتح مساحة العمل…</div></div>
+  <footer class="footer"><span id="storage-state"><span class="status-dot"></span> جارٍ التحقق من التخزين</span><span>التوقيت المحلي للرياض · مساحة عمل خاصة</span></footer>
+</main>
+<dialog id="modal" aria-labelledby="modal-title"><div class="modal-head"><div><h2 id="modal-title"></h2><p id="modal-subtitle"></p></div><button type="button" class="icon-btn" data-action="close-modal" aria-label="إغلاق" title="إغلاق"><span data-icon="x"></span></button></div><div id="modal-content"></div></dialog>
+<dialog id="confirmation" class="confirm-dialog" aria-labelledby="confirm-title"><div class="modal-head"><h2 id="confirm-title">تأكيد الإجراء</h2><button type="button" class="icon-btn" data-action="cancel-confirm" aria-label="إغلاق"><span data-icon="x"></span></button></div><div class="modal-body"><p id="confirm-message"></p></div><div class="modal-foot"><button class="button light" data-action="cancel-confirm">إلغاء</button><button class="button danger" id="confirm-button" type="button">تأكيد</button></div></dialog>
+<input id="file-input" type="file" hidden><div id="toast" role="status"></div><div id="print-area" hidden></div>
+</body></html>
